@@ -1,0 +1,63 @@
+{
+  "instance": "Instance",
+  "engine_type": "Engine Type",
+  "url": "URL",
+  "provider": "Provider",
+  "provider_account": "Cloud Account",
+  "region": "Region",
+  "operate": "Operation",
+  "add": {
+    "addDBInstance": "Add Database Instance",
+    "addDBInstanceDesc": "Set up and manage database accounts where you want the platform to discover sensitive data.",
+    "selfMaintain": {
+      "individual": "Add Individual Database Instance"
+    },
+    "third": {
+      "cloudAccount": "Import Database Instances from Cloud Account"
+    },
+    "individual": {
+      "via": "Individual Database Connection"
+    },
+    "account": {
+      "via": "Import via Cloud Account",
+      "step1": "Select Cloud Account",
+      "step1Desc": "Specify the corresponding provider and account ID.",
+      "step2": "Select Data Sources to Import",
+      "step2Desc": "Batch select multiple data sources to import.",
+      "step2list1": "Go to the CloudFormation console in your AWS account.",
+      "step2list2_1": "In ",
+      "step2list2_2": "Stacks",
+      "step2list2_3": ", click the button in the upper right corner",
+      "step2list2_4": "Create Stack",
+      "step2list2_5": " then select ",
+      "step2list2_6": "Use New Resources (Standard)",
+      "step2list3_1": "Paste the ",
+      "step2list3_2": "Amazon S3 URL",
+      "step2list3_3": " using the link you copied above.",
+      "step2list4": "Follow the steps to deploy the CloudFormation stack.",
+      "step2list5": "Wait until the CloudFormation stack is successfully deployed (installed).",
+      "step3": "After successfully installing the agent stack, re-enter the account ID",
+      "awsAccountId": "AWS Account ID"
+    },
+    "createMethod": "Creation Method",
+    "individualMethod": {
+      "label": "Individual Database",
+      "description": "Add by specifying four elements (address, protocol, database type, port) on the page"
+    },
+    "accountMethod": {
+      "label": "Cloud Account",
+      "description": "Add from third-party accounts (AWS, Google Cloud, Alibaba Cloud, etc.)"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "next": "Next",
+      "previous": "Previous",
+      "addSource": "Add Data Source",
+      "importSource": "Import Data Source"
+    },
+    "success": {
+      "add": "Data source added successfully, returning to list page in {{count}}s",
+      "import": "Data source imported successfully, returning in 5 seconds!"
+    }
+  }
+}

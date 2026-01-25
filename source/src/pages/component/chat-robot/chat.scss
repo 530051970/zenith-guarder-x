@@ -1,0 +1,57 @@
+// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+// SPDX-License-Identifier: MIT-0
+
+.chat-container {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    gap: var(--space-static-l, 24px);
+    padding-top: 30px;
+    margin-left: -10px;
+
+    min-block-size: 100%;
+
+    &:not(.classic) {
+        @media only screen and (min-width: 688px) and (max-width: 1280px) {
+            padding-inline: 60px;
+        }
+    }
+
+    &.classic {
+        inline-size: 100%;
+        block-size: 1000px;
+    }
+}
+
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-scaled-xs, 30px);
+
+    padding-block-start: var(--space-scaled-xxs, 2px);
+    padding-block-end: var(--space-scaled-m, 16px);
+    // padding-inline: var(--space-scaled-m, 16px);
+}
+
+.access-denied-alert-wrapper {
+    display: flex;
+    gap: var(--space-scaled-s, 8px);
+
+    &__box {
+        flex: 1;
+        overflow-x: auto;
+        padding-inline: var(--space-scaled-m, 16px);
+        padding-block: var(--space-scaled-s, 8px);
+        border: 2px solid var(--color-border-input-default, #d1d5db);
+        border-radius: var(--border-radius-input, 6px);
+        background: var(--color-background-input-default, #ffffff);
+    }
+}
+
+.other-content-vertically-align {
+    margin-inline-start: 50px;
+}
+
+.chat-container [data-testid="chat-container"] {
+    box-shadow: none !important;
+}

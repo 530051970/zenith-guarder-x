@@ -1,0 +1,30 @@
+.dialog {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #ffffff;
+    width: fit-content;
+    outline-offset: 5px;
+}
+
+.content {
+    display: flex;
+    align-items: baseline;
+}
+
+.dismiss {
+    order: 1;
+    padding-inline-end: 16px;
+}
+
+.inner-content {
+    flex: 1;
+    padding-block-start: 8px;
+    padding-block-end: 24px;
+    padding-inline-start: 16px;
+}
+
+.footer {
+    border-top: 1px solid #d1d5db;
+    padding-block: 8px;
+    padding-inline: 16px;
+}

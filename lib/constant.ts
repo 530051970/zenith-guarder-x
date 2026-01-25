@@ -1,6 +1,6 @@
 export class SolutionInfo {
-    static SOLUTION_PACKAGE_NAME = 'auth-hub-demo'
-    static SOLUTION_STACK_NAME = 'Authkit'
+    static SOLUTION_PACKAGE_NAME = 'zenith-guarder-x'
+    static SOLUTION_STACK_NAME = 'ZenithGuarderX'
     static VERSION = 'v1.0.0'
 }
 

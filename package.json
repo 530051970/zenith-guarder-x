@@ -1,8 +1,8 @@
 {
-  "name": "auth-hub-demo",
+  "name": "zenith-guarder-x",
   "version": "0.1.0",
   "bin": {
-    "auth-hub-demo": "bin/auth-hub-demo.js"
+    "zenith-guarder-x": "bin/zenith-guarder-x.js"
   },
   "scripts": {
     "build": "tsc",

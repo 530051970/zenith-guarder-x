@@ -1,0 +1,35 @@
+// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+// SPDX-License-Identifier: MIT-0
+
+.dialog {
+    border: 1px solid var(--color-border-divider-default, #006ce0);
+    border-radius: var(--border-radius-container, 8px);
+    background-color: var(--color-background-container, #f0fbff);
+    width: fit-content;
+
+    outline-offset: 5px;
+}
+
+.content {
+    display: flex;
+    align-items: baseline;
+}
+
+.dismiss {
+    order: 1;
+    padding-inline-end: var(--space-scaled-m, 16px);
+}
+
+.inner-content {
+    flex: 1;
+
+    padding-block-start: var(--space-scaled-s, 8px);
+    padding-block-end: var(--space-scaled-l, 24px);
+    padding-inline-start: var(--space-scaled-m, 16px);
+}
+
+.footer {
+    border-top: 1px solid var(--color-border-divider-default, #d1d5db);
+    padding-block: var(--space-scaled-s, 8px);
+    padding-inline: var(--space-scaled-m, 16px);
+}
